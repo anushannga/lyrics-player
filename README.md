@@ -35,6 +35,11 @@ This repository contains the Arduino lyric player projects listed below.
 | Radhawani | [radhawani](lyrics-player/radhawani/) | Whole-word Sinhala lyrics with progressive dots on held endings |
 | Viramayak | [viramayak](lyrics-player/viramayak/) | Whole-word Sinhala lyrics with progressive dots on held endings |
 | Nil Denethi | [nil-denethi](lyrics-player/nil-denethi/) | Whole-word Sinhala and English lyrics with progressive dots on held endings |
+| Dewaduthiyak | [dewaduthiyak](lyrics-player/dewaduthiyak/) | Whole-word Sinhala lyrics with progressive dots |
+| Galana Ganga | [galana-ganga](lyrics-player/galana-ganga/) | Whole-word Sinhala lyrics with progressive dots |
+| Pawi Yai | [pawi-yai](lyrics-player/pawi-yai/) | Whole-word Sinhala and English lyrics with progressive dots |
+| Mulawe | [mulawe](lyrics-player/mulawe/) | Whole-word Sinhala lyrics with progressive dots |
+| Thamarasa | [thamarasa](lyrics-player/thamarasa/) | Whole-word Sinhala lyrics with progressive dots |
 
 ## Requirements
 

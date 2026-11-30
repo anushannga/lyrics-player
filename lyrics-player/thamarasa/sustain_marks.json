@@ -1,0 +1,180 @@
+{
+  "selection": "Long aligned word endings held until the next lyric; not listening-confirmed",
+  "words": [
+    {
+      "line": 0,
+      "word": 2,
+      "text": "රැ",
+      "duration": 1.56,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 4,
+      "word": 2,
+      "text": "සොයා",
+      "duration": 1.48,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 5,
+      "word": 2,
+      "text": "මාලකම්",
+      "duration": 0.98,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 7,
+      "word": 3,
+      "text": "පවා",
+      "duration": 0.92,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 8,
+      "word": 1,
+      "text": "තාමරසා",
+      "duration": 1.98,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 9,
+      "word": 2,
+      "text": "හිනෙහුනා",
+      "duration": 1.36,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 10,
+      "word": 2,
+      "text": "වසා",
+      "duration": 0.96,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 11,
+      "word": 2,
+      "text": "හිනෙහුනා",
+      "duration": 1.64,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 13,
+      "word": 3,
+      "text": "මා",
+      "duration": 2.04,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 15,
+      "word": 3,
+      "text": "හා",
+      "duration": 1.94,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 17,
+      "word": 2,
+      "text": "සනසන්නම්",
+      "duration": 1.2,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 18,
+      "word": 1,
+      "text": "හා",
+      "duration": 3.32,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 19,
+      "word": 3,
+      "text": "නෑ",
+      "duration": 1.34,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 20,
+      "word": 4,
+      "text": "ඈ",
+      "duration": 0.98,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 23,
+      "word": 2,
+      "text": "සොයා",
+      "duration": 1.32,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 24,
+      "word": 2,
+      "text": "මාලකම්",
+      "duration": 1.16,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 25,
+      "word": 2,
+      "text": "ආදරෙන්",
+      "duration": 1.0,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 26,
+      "word": 3,
+      "text": "පවා",
+      "duration": 1.04,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 27,
+      "word": 1,
+      "text": "තාමරසා",
+      "duration": 1.78,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 28,
+      "word": 2,
+      "text": "හිනෙහුනා",
+      "duration": 1.4,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 30,
+      "word": 2,
+      "text": "හිනෙහුනා",
+      "duration": 1.38,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 31,
+      "word": 1,
+      "text": "තාමරසා",
+      "duration": 2.46,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 32,
+      "word": 2,
+      "text": "හිනෙහුනා",
+      "duration": 1.04,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 33,
+      "word": 2,
+      "text": "වසා",
+      "duration": 0.94,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 34,
+      "word": 2,
+      "text": "හිනෙහුනා",
+      "duration": 1.62,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    }
+  ]
+}

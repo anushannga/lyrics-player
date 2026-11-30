@@ -1,0 +1,374 @@
+[
+  {
+    "id": 0,
+    "language": "si",
+    "text": "මා නෙත්",
+    "alignment_text": "maa neth"
+  },
+  {
+    "id": 1,
+    "language": "si",
+    "text": "ඔබේ දෑස පැතුවට ආවේ නෑ",
+    "alignment_text": "obe daesa paethuwata aawe nae"
+  },
+  {
+    "id": 2,
+    "language": "si",
+    "text": "මාගේ තුරුලට",
+    "alignment_text": "maage thurulata"
+  },
+  {
+    "id": 3,
+    "language": "si",
+    "text": "පාවී යයි ආයේ",
+    "alignment_text": "paawee yayi aaye"
+  },
+  {
+    "id": 4,
+    "language": "si",
+    "text": "බිඳුනු පෙම හඹාලා",
+    "alignment_text": "bindunu pema hambalaa"
+  },
+  {
+    "id": 5,
+    "language": "si",
+    "text": "කඳුළු පිස දමාලා",
+    "alignment_text": "kandulu pisa damaalaa"
+  },
+  {
+    "id": 6,
+    "language": "si",
+    "text": "නුබව දකින ගානේ",
+    "alignment_text": "numba dakina gaane"
+  },
+  {
+    "id": 7,
+    "language": "si",
+    "text": "හිතම රිදෙන වානේ",
+    "alignment_text": "hithama ridena waane"
+  },
+  {
+    "id": 8,
+    "language": "si",
+    "text": "ඔහුට මනස දීලා",
+    "alignment_text": "ohuta manasa deelah"
+  },
+  {
+    "id": 9,
+    "language": "si",
+    "text": "සතුට සැඟවුණා නේ",
+    "alignment_text": "sathuta saengawunaa ne"
+  },
+  {
+    "id": 10,
+    "language": "si",
+    "text": "නුහුරු වචන ගානේ",
+    "alignment_text": "nuhuru wachana gaane"
+  },
+  {
+    "id": 11,
+    "language": "si",
+    "text": "බිඳෙන බිඳෙන හීනේ",
+    "alignment_text": "bindena bindena heene"
+  },
+  {
+    "id": 12,
+    "language": "si",
+    "text": "රිදුන හිතට ආයේ",
+    "alignment_text": "riduna hithata aaye"
+  },
+  {
+    "id": 13,
+    "language": "si",
+    "text": "කඳුළු පිරෙන වානේ",
+    "alignment_text": "kandulu pirena waane"
+  },
+  {
+    "id": 14,
+    "language": "si",
+    "text": "You're pickin' whenever he's callin'",
+    "alignment_text": "youre pickin whenever hes callin"
+  },
+  {
+    "id": 15,
+    "language": "si",
+    "text": "Curlin' your fist and you're bawlin'",
+    "alignment_text": "curlin your fist and youre bawlin"
+  },
+  {
+    "id": 16,
+    "language": "si",
+    "text": "Cryin' til 1 in the mornin'",
+    "alignment_text": "cryin til one in the mornin"
+  },
+  {
+    "id": 17,
+    "language": "si",
+    "text": "All of us know that it's all him",
+    "alignment_text": "all of us know that its all him"
+  },
+  {
+    "id": 18,
+    "language": "si",
+    "text": "නුබට ඔහුම වාගේ",
+    "alignment_text": "numbata ohuma waage"
+  },
+  {
+    "id": 19,
+    "language": "si",
+    "text": "මටද නුබම වූයේ",
+    "alignment_text": "matada numbama wooye"
+  },
+  {
+    "id": 20,
+    "language": "si",
+    "text": "සුසුම ළගම මාගේ",
+    "alignment_text": "susuma langama maage"
+  },
+  {
+    "id": 21,
+    "language": "si",
+    "text": "තනිව හඬන වානේ",
+    "alignment_text": "thaniwa handana waane"
+  },
+  {
+    "id": 22,
+    "language": "si",
+    "text": "මා නෙත්",
+    "alignment_text": "maa neth"
+  },
+  {
+    "id": 23,
+    "language": "si",
+    "text": "ඔබේ දෑස පැතුවට ආවේ නෑ",
+    "alignment_text": "obe daesa paethuwata aawe nae"
+  },
+  {
+    "id": 24,
+    "language": "si",
+    "text": "මාගේ තුරුලට",
+    "alignment_text": "maage thurulata"
+  },
+  {
+    "id": 25,
+    "language": "si",
+    "text": "පාවී යයි ආයේ",
+    "alignment_text": "paawee yayi aaye"
+  },
+  {
+    "id": 26,
+    "language": "si",
+    "text": "බිඳුනු පෙම හඹාලා",
+    "alignment_text": "bindunu pema hambalaa"
+  },
+  {
+    "id": 27,
+    "language": "si",
+    "text": "කඳුළු පිස දමාලා",
+    "alignment_text": "kandulu pisa damaalaa"
+  },
+  {
+    "id": 28,
+    "language": "si",
+    "text": "මා නෙත්",
+    "alignment_text": "maa neth"
+  },
+  {
+    "id": 29,
+    "language": "si",
+    "text": "ඔබේ දෑස පැතුවට ආවේ නෑ",
+    "alignment_text": "obe daesa paethuwata aawe nae"
+  },
+  {
+    "id": 30,
+    "language": "si",
+    "text": "මාගේ තුරුලට",
+    "alignment_text": "maage thurulata"
+  },
+  {
+    "id": 31,
+    "language": "si",
+    "text": "පාවී යයි ආයේ",
+    "alignment_text": "paawee yayi aaye"
+  },
+  {
+    "id": 32,
+    "language": "si",
+    "text": "බිඳුනු පෙම හඹාලා",
+    "alignment_text": "bindunu pema hambalaa"
+  },
+  {
+    "id": 33,
+    "language": "si",
+    "text": "කඳුළු පිස දමාලා",
+    "alignment_text": "kandulu pisa damaalaa"
+  },
+  {
+    "id": 34,
+    "language": "si",
+    "text": "නුබව දකින ගානේ",
+    "alignment_text": "numba dakina gaane"
+  },
+  {
+    "id": 35,
+    "language": "si",
+    "text": "හිතම රිදෙන වානේ",
+    "alignment_text": "hithama ridena waane"
+  },
+  {
+    "id": 36,
+    "language": "si",
+    "text": "ඇයට බැඳුනු ලෝකේ",
+    "alignment_text": "aeyata baendunu loke"
+  },
+  {
+    "id": 37,
+    "language": "si",
+    "text": "කඳුළු ගණින වානේ",
+    "alignment_text": "kandulu ganina waane"
+  },
+  {
+    "id": 38,
+    "language": "si",
+    "text": "වැරදි අහන මානේ",
+    "alignment_text": "waeradi ahana maane"
+  },
+  {
+    "id": 39,
+    "language": "si",
+    "text": "ගුලිව හඬන හීනේ",
+    "alignment_text": "guliwa handana heene"
+  },
+  {
+    "id": 40,
+    "language": "si",
+    "text": "තරුම මැකෙන යාමේ",
+    "alignment_text": "tharuma maekena yaame"
+  },
+  {
+    "id": 41,
+    "language": "si",
+    "text": "මගෙම හිතම පෑරේ",
+    "alignment_text": "magema hithama paere"
+  },
+  {
+    "id": 42,
+    "language": "si",
+    "text": "You're pickin' whenever he's callin'",
+    "alignment_text": "youre pickin whenever hes callin"
+  },
+  {
+    "id": 43,
+    "language": "si",
+    "text": "Curlin' your fist and you're bawlin'",
+    "alignment_text": "curlin your fist and youre bawlin"
+  },
+  {
+    "id": 44,
+    "language": "si",
+    "text": "Cryin' til 1 in the mornin'",
+    "alignment_text": "cryin til one in the mornin"
+  },
+  {
+    "id": 45,
+    "language": "si",
+    "text": "All of us know that it's all him",
+    "alignment_text": "all of us know that its all him"
+  },
+  {
+    "id": 46,
+    "language": "si",
+    "text": "නුබට ඔහුම වාගේ",
+    "alignment_text": "numbata ohuma waage"
+  },
+  {
+    "id": 47,
+    "language": "si",
+    "text": "මටද නුබම වූයේ",
+    "alignment_text": "matada numbama wooye"
+  },
+  {
+    "id": 48,
+    "language": "si",
+    "text": "සුසුම ළගම මාගේ",
+    "alignment_text": "susuma langama maage"
+  },
+  {
+    "id": 49,
+    "language": "si",
+    "text": "තනිව හඬන වානේ",
+    "alignment_text": "thaniwa handana waane"
+  },
+  {
+    "id": 50,
+    "language": "si",
+    "text": "මා නෙත්",
+    "alignment_text": "maa neth"
+  },
+  {
+    "id": 51,
+    "language": "si",
+    "text": "ඔබේ දෑස පැතුවට ආවේ නෑ",
+    "alignment_text": "obe daesa paethuwata aawe nae"
+  },
+  {
+    "id": 52,
+    "language": "si",
+    "text": "මාගේ තුරුලට",
+    "alignment_text": "maage thurulata"
+  },
+  {
+    "id": 53,
+    "language": "si",
+    "text": "පාවී යයි ආයේ",
+    "alignment_text": "paawee yayi aaye"
+  },
+  {
+    "id": 54,
+    "language": "si",
+    "text": "බිඳුනු පෙම හඹාලා",
+    "alignment_text": "bindunu pema hambalaa"
+  },
+  {
+    "id": 55,
+    "language": "si",
+    "text": "කඳුළු පිස දමාලා",
+    "alignment_text": "kandulu pisa damaalaa"
+  },
+  {
+    "id": 56,
+    "language": "si",
+    "text": "මා නෙත්",
+    "alignment_text": "maa neth"
+  },
+  {
+    "id": 57,
+    "language": "si",
+    "text": "ඔබේ දෑස පැතුවට ආවේ නෑ",
+    "alignment_text": "obe daesa paethuwata aawe nae"
+  },
+  {
+    "id": 58,
+    "language": "si",
+    "text": "මාගේ තුරුලට",
+    "alignment_text": "maage thurulata"
+  },
+  {
+    "id": 59,
+    "language": "si",
+    "text": "පාවී යයි ආයේ",
+    "alignment_text": "paawee yayi aaye"
+  },
+  {
+    "id": 60,
+    "language": "si",
+    "text": "බිඳුනු පෙම හඹාලා",
+    "alignment_text": "bindunu pema hambalaa"
+  },
+  {
+    "id": 61,
+    "language": "si",
+    "text": "කඳුළු පිස දමාලා",
+    "alignment_text": "kandulu pisa damaalaa"
+  }
+]

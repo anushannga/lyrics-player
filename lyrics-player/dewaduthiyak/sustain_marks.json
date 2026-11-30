@@ -1,0 +1,124 @@
+{
+  "selection": "Long aligned word endings held until the next lyric; not listening-confirmed",
+  "words": [
+    {
+      "line": 2,
+      "word": 5,
+      "text": "සුවේ",
+      "duration": 1.22,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 3,
+      "word": 5,
+      "text": "මගේ",
+      "duration": 1.36,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 4,
+      "word": 5,
+      "text": "තලේ",
+      "duration": 1.16,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 6,
+      "word": 5,
+      "text": "සුවේ",
+      "duration": 1.3,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 8,
+      "word": 7,
+      "text": "පියවී",
+      "duration": 1.72,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 9,
+      "word": 5,
+      "text": "දැනේ",
+      "duration": 1.06,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 10,
+      "word": 2,
+      "text": "පිනාවී",
+      "duration": 2.04,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 12,
+      "word": 5,
+      "text": "තලේ",
+      "duration": 1.16,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 14,
+      "word": 5,
+      "text": "සුවේ",
+      "duration": 1.52,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 15,
+      "word": 5,
+      "text": "මගේ",
+      "duration": 1.2,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 16,
+      "word": 4,
+      "text": "වෙලාවේ",
+      "duration": 1.66,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 17,
+      "word": 3,
+      "text": "හැඟුමන්",
+      "duration": 1.04,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 20,
+      "word": 4,
+      "text": "අවසන්",
+      "duration": 1.24,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 21,
+      "word": 5,
+      "text": "තලේ",
+      "duration": 1.12,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 23,
+      "word": 5,
+      "text": "සුවේ",
+      "duration": 1.46,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 24,
+      "word": 5,
+      "text": "මගේ",
+      "duration": 1.18,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 25,
+      "word": 5,
+      "text": "තලේ",
+      "duration": 0.94,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    }
+  ]
+}

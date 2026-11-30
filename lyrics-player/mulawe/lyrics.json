@@ -1,0 +1,200 @@
+[
+  {
+    "id": 0,
+    "language": "si",
+    "text": "ඉඟි බිඟි පානා නෙතු මානේ",
+    "alignment_text": "ingi bingi paanaa nethu maane"
+  },
+  {
+    "id": 1,
+    "language": "si",
+    "text": "හිඳිමි නැවතිලා",
+    "alignment_text": "hindimi naewathilaa"
+  },
+  {
+    "id": 2,
+    "language": "si",
+    "text": "නොඉඳුල් හාදුව ළඟ සෙව්වේ",
+    "alignment_text": "noindul haaduwa langa sewwae"
+  },
+  {
+    "id": 3,
+    "language": "si",
+    "text": "සෙනෙහේ නොවේද මා",
+    "alignment_text": "senehe noweda maa"
+  },
+  {
+    "id": 4,
+    "language": "si",
+    "text": "මතු හිමි නොවුනට කම් නෑ ශ්‍රියාවේ",
+    "alignment_text": "mathu himi nowunata kam nae shriyaawe"
+  },
+  {
+    "id": 5,
+    "language": "si",
+    "text": "දනිමි පමාවත් මගෙමයි",
+    "alignment_text": "danimi pamaawath magemai"
+  },
+  {
+    "id": 6,
+    "language": "si",
+    "text": "නොහෙලූවා නම් මා මුලාවේ",
+    "alignment_text": "noheluwaa nam maa mulaawe"
+  },
+  {
+    "id": 7,
+    "language": "si",
+    "text": "අදටත් නුඹේ ළඟමයි",
+    "alignment_text": "adathath numbe langamai"
+  },
+  {
+    "id": 8,
+    "language": "si",
+    "text": "අහිමිව යන බැව් දැන බැඳුනේ",
+    "alignment_text": "ahimiwa yana baew daena baendune"
+  },
+  {
+    "id": 9,
+    "language": "si",
+    "text": "දැන දැනමයි නුඹ ළඟ රැඳුනේ",
+    "alignment_text": "daena daenamai numba langa raendune"
+  },
+  {
+    "id": 10,
+    "language": "si",
+    "text": "හිමිකම් නැති ළැම මත හැඬුනේ",
+    "alignment_text": "himikam naethi laema matha haendune"
+  },
+  {
+    "id": 11,
+    "language": "si",
+    "text": "සනසනු හැකිදෝ කඳුළට මේ",
+    "alignment_text": "sanasanu haekido kandulata me"
+  },
+  {
+    "id": 12,
+    "language": "si",
+    "text": "සිඳගනාවී නුඹමයි සසරෙම පැතුවේ",
+    "alignment_text": "sindaganaawi numbamai sasarema paethuwe"
+  },
+  {
+    "id": 13,
+    "language": "si",
+    "text": "හිමි නැතිනම් කිම නුඹගේ උණුහුම දැනුනේ",
+    "alignment_text": "himi naethinam kima numbage unuhuma daenune"
+  },
+  {
+    "id": 14,
+    "language": "si",
+    "text": "දෙතැනක වූවත් නැත මිය යනු සෙනෙහස මේ",
+    "alignment_text": "dethaenaka woowath naetha miya yanu senehasa me"
+  },
+  {
+    "id": 15,
+    "language": "si",
+    "text": "එන අත්භවයක හෝ නුඹ හිමිවේවි ද ලඳුනේ",
+    "alignment_text": "ena athbhawayaka ho numba himiwewi da landune"
+  },
+  {
+    "id": 16,
+    "language": "si",
+    "text": "කඳුළැලි මා නවතා යළි හිනැහෙන්නම්",
+    "alignment_text": "kandulaeli maa nawathaa yali hinaehennam"
+  },
+  {
+    "id": 17,
+    "language": "si",
+    "text": "ඔය මුවගේ පෙර සේ මදහස වේ නම්",
+    "alignment_text": "oya muwage pera se madahasa we nam"
+  },
+  {
+    "id": 18,
+    "language": "si",
+    "text": "තුරුලේ හොවමින් නළලත හාදු තියන්නම්",
+    "alignment_text": "thurule howamin nalalatha haadu thiyannam"
+  },
+  {
+    "id": 19,
+    "language": "si",
+    "text": "රිදුමන් සඟවා මා නුඹ හට සමු දෙන්නම්",
+    "alignment_text": "riduman sangawaa maa numba hata samu dennam"
+  },
+  {
+    "id": 20,
+    "language": "si",
+    "text": "අහිමිව යන බැව් දැන බැඳුනේ",
+    "alignment_text": "ahimiwa yana baew daena baendune"
+  },
+  {
+    "id": 21,
+    "language": "si",
+    "text": "දැන දැනමයි නුඹ ළඟ රැඳුනේ",
+    "alignment_text": "daena daenamai numba langa raendune"
+  },
+  {
+    "id": 22,
+    "language": "si",
+    "text": "හිමිකම් නැති ළැම මත හැඬුනේ",
+    "alignment_text": "himikam naethi laema matha haendune"
+  },
+  {
+    "id": 23,
+    "language": "si",
+    "text": "සනසනු හැකිදෝ කඳුළට මේ",
+    "alignment_text": "sanasanu haekido kandulata me"
+  },
+  {
+    "id": 24,
+    "language": "si",
+    "text": "සිඳගනාවී නුඹමයි සසරෙම පැතුවේ",
+    "alignment_text": "sindaganaawi numbamai sasarema paethuwe"
+  },
+  {
+    "id": 25,
+    "language": "si",
+    "text": "හිමි නැතිනම් කිම නුඹගේ උණුහුම දැනුනේ",
+    "alignment_text": "himi naethinam kima numbage unuhuma daenune"
+  },
+  {
+    "id": 26,
+    "language": "si",
+    "text": "දෙතැනක වූවත් නැත මිය යනු සෙනෙහස මේ",
+    "alignment_text": "dethaenaka woowath naetha miya yanu senehasa me"
+  },
+  {
+    "id": 27,
+    "language": "si",
+    "text": "එන අත්භවයක හෝ නුඹ හිමිවේවි ද ලඳුනේ",
+    "alignment_text": "ena athbhawayaka ho numba himiwewi da landune"
+  },
+  {
+    "id": 28,
+    "language": "si",
+    "text": "සිඳගනාවී නුඹමයි සසරෙම පැතුවේ",
+    "alignment_text": "sindaganaawi numbamai sasarema paethuwe"
+  },
+  {
+    "id": 29,
+    "language": "si",
+    "text": "හිමි නැතිනම් කිම නුඹගේ උණුහුම දැනුනේ",
+    "alignment_text": "himi naethinam kima numbage unuhuma daenune"
+  },
+  {
+    "id": 30,
+    "language": "si",
+    "text": "දෙතැනක වූවත් නැත මිය යනු සෙනෙහස මේ",
+    "alignment_text": "dethaenaka woowath naetha miya yanu senehasa me"
+  },
+  {
+    "id": 31,
+    "language": "si",
+    "text": "එන අත්භවයක හෝ නුඹ හිමිවේවි ද ලඳුනේ",
+    "alignment_text": "ena athbhawayaka ho numba himiwewi da landune"
+  },
+  {
+    "id": 32,
+    "language": "si",
+    "text": "එන අත්භවයක හෝ නුඹ හිමිවේවි ද ලඳුනේ",
+    "alignment_text": "ena athbhawayaka ho numba himiwewi da landune"
+  }
+]

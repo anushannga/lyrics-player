@@ -1,0 +1,138 @@
+{
+  "selection": "Long aligned word endings held until the next lyric; not listening-confirmed",
+  "words": [
+    {
+      "line": 0,
+      "word": 3,
+      "text": "දොඩවන්නම්",
+      "duration": 1.52,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 1,
+      "word": 3,
+      "text": "මත්වෙන්නම්",
+      "duration": 1.92,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 2,
+      "word": 3,
+      "text": "සිපගන්නම්",
+      "duration": 1.68,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 3,
+      "word": 3,
+      "text": "කතාකරන්",
+      "duration": 2.4,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 4,
+      "word": 3,
+      "text": "වාගේ",
+      "duration": 1.18,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 6,
+      "word": 2,
+      "text": "නෑනේ",
+      "duration": 1.28,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 7,
+      "word": 4,
+      "text": "වරුනේ",
+      "duration": 0.96,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 9,
+      "word": 1,
+      "text": "පිවිසෙන්න",
+      "duration": 0.98,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 13,
+      "word": 3,
+      "text": "දෙකොපුල",
+      "duration": 0.9,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 17,
+      "word": 2,
+      "text": "සම්මාදිට්ඨිය",
+      "duration": 1.18,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 21,
+      "word": 6,
+      "text": "සොබා",
+      "duration": 1.12,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 24,
+      "word": 3,
+      "text": "දොඩවන්නම්",
+      "duration": 1.4,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 25,
+      "word": 3,
+      "text": "මත්වෙන්නම්",
+      "duration": 1.96,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 26,
+      "word": 3,
+      "text": "සිපගන්නම්",
+      "duration": 1.98,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 27,
+      "word": 3,
+      "text": "කතාකරන්",
+      "duration": 2.32,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 28,
+      "word": 3,
+      "text": "වාගේ",
+      "duration": 1.16,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 29,
+      "word": 4,
+      "text": "වරුනේ",
+      "duration": 0.9,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 30,
+      "word": 2,
+      "text": "නෑනේ",
+      "duration": 1.3,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 31,
+      "word": 4,
+      "text": "වරුනේ",
+      "duration": 0.9,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    }
+  ]
+}

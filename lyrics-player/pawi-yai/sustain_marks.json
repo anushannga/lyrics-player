@@ -1,0 +1,159 @@
+{
+  "selection": "Long aligned word endings held until the next lyric; not listening-confirmed",
+  "words": [
+    {
+      "line": 1,
+      "word": 4,
+      "text": "නෑ",
+      "duration": 1.3,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 4,
+      "word": 2,
+      "text": "හඹාලා",
+      "duration": 1.04,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 7,
+      "word": 2,
+      "text": "වානේ",
+      "duration": 1.02,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 8,
+      "word": 2,
+      "text": "දීලා",
+      "duration": 0.92,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 14,
+      "word": 4,
+      "text": "callin'",
+      "duration": 1.02,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 19,
+      "word": 2,
+      "text": "වූයේ",
+      "duration": 1.0,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 23,
+      "word": 4,
+      "text": "නෑ",
+      "duration": 1.42,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 26,
+      "word": 2,
+      "text": "හඹාලා",
+      "duration": 1.1,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 27,
+      "word": 2,
+      "text": "දමාලා",
+      "duration": 1.14,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 29,
+      "word": 4,
+      "text": "නෑ",
+      "duration": 1.3,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 32,
+      "word": 2,
+      "text": "හඹාලා",
+      "duration": 1.12,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 33,
+      "word": 2,
+      "text": "දමාලා",
+      "duration": 1.18,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 42,
+      "word": 4,
+      "text": "callin'",
+      "duration": 1.0,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 47,
+      "word": 2,
+      "text": "වූයේ",
+      "duration": 1.02,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 50,
+      "word": 1,
+      "text": "නෙත්",
+      "duration": 0.92,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 51,
+      "word": 4,
+      "text": "නෑ",
+      "duration": 1.34,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 54,
+      "word": 2,
+      "text": "හඹාලා",
+      "duration": 1.12,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 55,
+      "word": 2,
+      "text": "දමාලා",
+      "duration": 1.08,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 56,
+      "word": 1,
+      "text": "නෙත්",
+      "duration": 1.24,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 57,
+      "word": 4,
+      "text": "නෑ",
+      "duration": 1.18,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 60,
+      "word": 2,
+      "text": "හඹාලා",
+      "duration": 1.16,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 61,
+      "word": 2,
+      "text": "දමාලා",
+      "duration": 1.56,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    }
+  ]
+}
