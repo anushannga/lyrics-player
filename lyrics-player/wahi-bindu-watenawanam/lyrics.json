@@ -1,0 +1,200 @@
+[
+  {
+    "id": 0,
+    "language": "si",
+    "text": "රෑපානේ තරුවක් දිස්වෙන්නේ",
+    "alignment_text": "raepaane tharuwak diswenne"
+  },
+  {
+    "id": 1,
+    "language": "si",
+    "text": "නුඹ කෝ කියා",
+    "alignment_text": "numba ko kiyaa"
+  },
+  {
+    "id": 2,
+    "language": "si",
+    "text": "ඇසුවා එදා",
+    "alignment_text": "aesuwaa edaa"
+  },
+  {
+    "id": 3,
+    "language": "si",
+    "text": "මාගවින් තනියයි වැලපෙන්නේ",
+    "alignment_text": "maagawin thaniyai waelapenne"
+  },
+  {
+    "id": 4,
+    "language": "si",
+    "text": "කඳුලින් සදා",
+    "alignment_text": "kandulin sadaa"
+  },
+  {
+    "id": 5,
+    "language": "si",
+    "text": "මල්දම් ගොතා",
+    "alignment_text": "maldam gothaa"
+  },
+  {
+    "id": 6,
+    "language": "si",
+    "text": "හිරි වැටුනු සඳ සේයා",
+    "alignment_text": "hiri waetunu sanda seyaa"
+  },
+  {
+    "id": 7,
+    "language": "si",
+    "text": "නිදිවරපු රෑ මාහා",
+    "alignment_text": "nidiwarapu rae maahaa"
+  },
+  {
+    "id": 8,
+    "language": "si",
+    "text": "තනිවෙන්න හදවත් දැන් හිඟයි",
+    "alignment_text": "thaniwenna hadawath daen hingai"
+  },
+  {
+    "id": 9,
+    "language": "si",
+    "text": "වැහිබිඳු වැටෙනවානම්",
+    "alignment_text": "waehibindu waetenawaanam"
+  },
+  {
+    "id": 10,
+    "language": "si",
+    "text": "සුළඟත් සැලෙනවානම්",
+    "alignment_text": "sulangath saelenawaanam"
+  },
+  {
+    "id": 11,
+    "language": "si",
+    "text": "මොහතක් තනිවී විඳිමී ආදරේ",
+    "alignment_text": "mohothak thaniwee windimee aadare"
+  },
+  {
+    "id": 12,
+    "language": "si",
+    "text": "ලංවී ඉන්නෙ මා නම්",
+    "alignment_text": "langwee inne maa nam"
+  },
+  {
+    "id": 13,
+    "language": "si",
+    "text": "රහසක් කියනවා නම්",
+    "alignment_text": "rahasak kiyanawaa nam"
+  },
+  {
+    "id": 14,
+    "language": "si",
+    "text": "මොහොමත් තනිවී සොයමී ආදරේ",
+    "alignment_text": "mohomath thaniwee soyamee aadare"
+  },
+  {
+    "id": 15,
+    "language": "si",
+    "text": "මන ලෝලරංග සේනා",
+    "alignment_text": "mana lolaranga senaa"
+  },
+  {
+    "id": 16,
+    "language": "si",
+    "text": "හදේ සියුම්ව දහරා",
+    "alignment_text": "hade siyumwa daharaa"
+  },
+  {
+    "id": 17,
+    "language": "si",
+    "text": "නැවතිලා නැවතිලා නේ",
+    "alignment_text": "naewathilaa naewathilaa ne"
+  },
+  {
+    "id": 18,
+    "language": "si",
+    "text": "නුඹ රහසෙ කියන ගීතා",
+    "alignment_text": "numba rahase kiyana geethaa"
+  },
+  {
+    "id": 19,
+    "language": "si",
+    "text": "සෙමින් ඇසෙන්නෙ මාත්‍රා",
+    "alignment_text": "semin aesenne maathraa"
+  },
+  {
+    "id": 20,
+    "language": "si",
+    "text": "පැටලිලා පැටලිලා නේ",
+    "alignment_text": "paetalilaa paetalilaa ne"
+  },
+  {
+    "id": 21,
+    "language": "si",
+    "text": "හිරිවැටුනු සඳ සේයා",
+    "alignment_text": "hiriwaetunu sanda seyaa"
+  },
+  {
+    "id": 22,
+    "language": "si",
+    "text": "නිදි වරපු රෑ මාහා",
+    "alignment_text": "nidi warapu rae maahaa"
+  },
+  {
+    "id": 23,
+    "language": "si",
+    "text": "තනිවෙන්න හදවත් දැන් හිඟයි",
+    "alignment_text": "thaniwenna hadawath daen hingai"
+  },
+  {
+    "id": 24,
+    "language": "si",
+    "text": "වැහිබිඳු වැටෙනවානම්",
+    "alignment_text": "waehibindu waetenawaanam"
+  },
+  {
+    "id": 25,
+    "language": "si",
+    "text": "සුළඟත් සැලෙනවානම්",
+    "alignment_text": "sulangath saelenawaanam"
+  },
+  {
+    "id": 26,
+    "language": "si",
+    "text": "මොහතක් තනිවී විඳිමී ආදරේ",
+    "alignment_text": "mohothak thaniwee windimee aadare"
+  },
+  {
+    "id": 27,
+    "language": "si",
+    "text": "වැහිබිඳු වැටෙනවානම්",
+    "alignment_text": "waehibindu waetenawaanam"
+  },
+  {
+    "id": 28,
+    "language": "si",
+    "text": "සුළඟත් සැලෙනවානම්",
+    "alignment_text": "sulangath saelenawaanam"
+  },
+  {
+    "id": 29,
+    "language": "si",
+    "text": "මොහතක් තනිවී විඳිමී ආදරේ",
+    "alignment_text": "mohothak thaniwee windimee aadare"
+  },
+  {
+    "id": 30,
+    "language": "si",
+    "text": "ලංවී ඉන්නෙ මා නම්",
+    "alignment_text": "langwee inne maa nam"
+  },
+  {
+    "id": 31,
+    "language": "si",
+    "text": "රහසක් කියනවා නම්",
+    "alignment_text": "rahasak kiyanawaa nam"
+  },
+  {
+    "id": 32,
+    "language": "si",
+    "text": "මොහොමත් තනිවී සොයමී ආදරේ",
+    "alignment_text": "mohomath thaniwee soyamee aadare"
+  }
+]

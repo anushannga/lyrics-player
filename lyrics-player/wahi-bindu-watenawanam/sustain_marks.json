@@ -1,0 +1,124 @@
+{
+  "selection": "Long aligned word endings held until the next lyric; not listening-confirmed",
+  "words": [
+    {
+      "line": 1,
+      "word": 2,
+      "text": "කියා",
+      "duration": 1.36,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 3,
+      "word": 2,
+      "text": "වැලපෙන්නේ",
+      "duration": 1.18,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 4,
+      "word": 1,
+      "text": "සදා",
+      "duration": 1.98,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 5,
+      "word": 1,
+      "text": "ගොතා",
+      "duration": 1.32,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 7,
+      "word": 2,
+      "text": "මාහා",
+      "duration": 1.14,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 9,
+      "word": 1,
+      "text": "වැටෙනවානම්",
+      "duration": 1.54,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 10,
+      "word": 1,
+      "text": "සැලෙනවානම්",
+      "duration": 1.72,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 15,
+      "word": 2,
+      "text": "සේනා",
+      "duration": 1.0,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 16,
+      "word": 2,
+      "text": "දහරා",
+      "duration": 1.36,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 18,
+      "word": 3,
+      "text": "ගීතා",
+      "duration": 1.06,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 19,
+      "word": 2,
+      "text": "මාත්‍රා",
+      "duration": 1.62,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 22,
+      "word": 3,
+      "text": "මාහා",
+      "duration": 1.1,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 24,
+      "word": 1,
+      "text": "වැටෙනවානම්",
+      "duration": 1.54,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 25,
+      "word": 1,
+      "text": "සැලෙනවානම්",
+      "duration": 1.84,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 27,
+      "word": 1,
+      "text": "වැටෙනවානම්",
+      "duration": 1.54,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 28,
+      "word": 1,
+      "text": "සැලෙනවානම්",
+      "duration": 1.82,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 32,
+      "word": 3,
+      "text": "ආදරේ",
+      "duration": 0.96,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    }
+  ]
+}

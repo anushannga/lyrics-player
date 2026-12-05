@@ -1,0 +1,1545 @@
+{
+  "lyrics_id": "34c95ce298173a82",
+  "audio_sha256": "53eecd1149664434734d0b91200b74aa08802bbdcbdafa8123092a70a6c704a7",
+  "duration": 228.2026875,
+  "listening_confirmed": false,
+  "method": "Forced alignment to the exact recording using recognized vocal phrase windows",
+  "cues": [
+    {
+      "time": 0,
+      "page": -1,
+      "kind": "silence",
+      "style": "melodic"
+    },
+    {
+      "time": 6.92,
+      "page": 0,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 7.34,
+      "page": 1,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 8.08,
+      "page": 2,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 8.68,
+      "page": 3,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 9.18,
+      "page": 4,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 10.12,
+      "page": 5,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 10.34,
+      "page": 6,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 11.0,
+      "page": 7,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 11.74,
+      "page": 8,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 12.34,
+      "page": 9,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 12.835,
+      "page": 10,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 13.33,
+      "page": 11,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 13.825,
+      "page": 12,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 18.2,
+      "page": 13,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 20.24,
+      "page": 14,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 21.08,
+      "page": 15,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 21.48,
+      "page": 16,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 22.12,
+      "page": 17,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 22.74,
+      "page": 18,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 23.64,
+      "page": 19,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 24.32,
+      "page": 20,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 25.18,
+      "page": 21,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 25.44,
+      "page": 22,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 25.875,
+      "page": 23,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 26.31,
+      "page": 24,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 26.745,
+      "page": 25,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 32.22,
+      "page": 26,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 32.54,
+      "page": 27,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 33.08,
+      "page": 28,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 33.86,
+      "page": 29,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 34.72,
+      "page": 30,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 35.44,
+      "page": 31,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 35.86,
+      "page": 32,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 36.5,
+      "page": 33,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 37.18,
+      "page": 34,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 38.48,
+      "page": 35,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 38.79,
+      "page": 36,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 39.1,
+      "page": 37,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 39.41,
+      "page": 38,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 45.06,
+      "page": 39,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 45.56,
+      "page": 40,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 46.02,
+      "page": 41,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 46.92,
+      "page": 42,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 47.23,
+      "page": 43,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 47.54,
+      "page": 44,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 47.85,
+      "page": 45,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 48.16,
+      "page": 46,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 48.78,
+      "page": 47,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 49.36,
+      "page": 48,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 50.22,
+      "page": 49,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 51.44,
+      "page": 50,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 51.9,
+      "page": 51,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 52.36,
+      "page": 52,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 52.82,
+      "page": 53,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 58.22,
+      "page": 54,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 58.905,
+      "page": 55,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 59.59,
+      "page": 56,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 60.275,
+      "page": 57,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 60.96,
+      "page": 58,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 61.74,
+      "page": 59,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 62.74,
+      "page": 60,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 63.155,
+      "page": 61,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 63.57,
+      "page": 62,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 63.985,
+      "page": 63,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 64.4,
+      "page": 64,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 65.02,
+      "page": 65,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 65.38,
+      "page": 66,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 65.89,
+      "page": 67,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 66.4,
+      "page": 68,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 66.91,
+      "page": 69,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 67.42,
+      "page": 70,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 68.24,
+      "page": 71,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 68.68,
+      "page": 72,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 69.33,
+      "page": 73,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 69.98,
+      "page": 74,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 70.63,
+      "page": 75,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 71.58,
+      "page": 76,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 72.17,
+      "page": 77,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 72.76,
+      "page": 78,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 73.35,
+      "page": 79,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 73.94,
+      "page": 80,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 74.66,
+      "page": 81,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 75.66,
+      "page": 82,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 76.06,
+      "page": 83,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 76.46,
+      "page": 84,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 76.86,
+      "page": 85,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 77.26,
+      "page": 86,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 77.9,
+      "page": 87,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 78.46,
+      "page": 88,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 79.005,
+      "page": 89,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 79.55,
+      "page": 90,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 80.095,
+      "page": 91,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 80.64,
+      "page": 92,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 81.26,
+      "page": 93,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 81.7,
+      "page": 94,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 82.37,
+      "page": 95,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 83.04,
+      "page": 96,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 83.71,
+      "page": 97,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 90.66,
+      "page": 98,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 91.8,
+      "page": 99,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 92.44,
+      "page": 100,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 93.52,
+      "page": 101,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 93.75,
+      "page": 102,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 93.98,
+      "page": 103,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 94.21,
+      "page": 104,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 94.44,
+      "page": 105,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 94.9,
+      "page": 106,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 95.72,
+      "page": 107,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 96.86,
+      "page": 108,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 97.28,
+      "page": 109,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 97.7,
+      "page": 110,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 98.12,
+      "page": 111,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 103.72,
+      "page": 112,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 104.58,
+      "page": 113,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 105.38,
+      "page": 114,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 106.46,
+      "page": 115,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 107.2,
+      "page": 116,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 108.02,
+      "page": 117,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 108.7,
+      "page": 118,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 109.1,
+      "page": 119,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 109.82,
+      "page": 120,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 110.245,
+      "page": 121,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 110.67,
+      "page": 122,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 111.095,
+      "page": 123,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 116.4,
+      "page": 124,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 116.8,
+      "page": 125,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 117.42,
+      "page": 126,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 118.36,
+      "page": 127,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 119.04,
+      "page": 128,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 119.82,
+      "page": 129,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 120.2,
+      "page": 130,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 120.84,
+      "page": 131,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 121.72,
+      "page": 132,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 122.82,
+      "page": 133,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 123.055,
+      "page": 134,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 123.29,
+      "page": 135,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 123.525,
+      "page": 136,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 129.34,
+      "page": 137,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 129.84,
+      "page": 138,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 130.36,
+      "page": 139,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 131.18,
+      "page": 140,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 131.475,
+      "page": 141,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 131.77,
+      "page": 142,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 132.065,
+      "page": 143,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 132.36,
+      "page": 144,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 133.1,
+      "page": 145,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 133.64,
+      "page": 146,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 134.58,
+      "page": 147,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 135.7,
+      "page": 148,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 136.175,
+      "page": 149,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 136.65,
+      "page": 150,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 137.125,
+      "page": 151,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 142.62,
+      "page": 152,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 143.245,
+      "page": 153,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 143.87,
+      "page": 154,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 144.495,
+      "page": 155,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 145.12,
+      "page": 156,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 146.04,
+      "page": 157,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 147.02,
+      "page": 158,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 147.415,
+      "page": 159,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 147.81,
+      "page": 160,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 148.205,
+      "page": 161,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 148.6,
+      "page": 162,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 149.34,
+      "page": 163,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 149.66,
+      "page": 164,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 150.19,
+      "page": 165,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 150.72,
+      "page": 166,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 151.25,
+      "page": 167,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 151.78,
+      "page": 168,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 152.56,
+      "page": 169,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 153.0,
+      "page": 170,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 153.645,
+      "page": 171,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 154.29,
+      "page": 172,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 154.935,
+      "page": 173,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 155.88,
+      "page": 174,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 156.415,
+      "page": 175,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 156.95,
+      "page": 176,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 157.485,
+      "page": 177,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 158.02,
+      "page": 178,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 159.0,
+      "page": 179,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 160.12,
+      "page": 180,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 160.47,
+      "page": 181,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 160.82,
+      "page": 182,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 161.17,
+      "page": 183,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 161.52,
+      "page": 184,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 162.26,
+      "page": 185,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 162.8,
+      "page": 186,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 163.275,
+      "page": 187,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 163.75,
+      "page": 188,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 164.225,
+      "page": 189,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 164.7,
+      "page": 190,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 165.54,
+      "page": 191,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 165.98,
+      "page": 192,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 166.5,
+      "page": 193,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 167.02,
+      "page": 194,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 167.54,
+      "page": 195,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 168.21,
+      "page": -1,
+      "kind": "silence",
+      "style": "melodic"
+    },
+    {
+      "time": 182.0,
+      "page": 196,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 182.48,
+      "page": 197,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 183.24,
+      "page": 198,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 183.86,
+      "page": 199,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 184.32,
+      "page": 200,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 184.82,
+      "page": 201,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 185.54,
+      "page": 202,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 186.18,
+      "page": 203,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 186.92,
+      "page": 204,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 187.58,
+      "page": 205,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 187.93,
+      "page": 206,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 188.28,
+      "page": 207,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 188.63,
+      "page": 208,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 194.34,
+      "page": 209,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 194.91,
+      "page": 210,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 195.48,
+      "page": 211,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 196.05,
+      "page": 212,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 196.62,
+      "page": 213,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 197.92,
+      "page": 214,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 199.04,
+      "page": 215,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 199.4,
+      "page": 216,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 199.76,
+      "page": 217,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 200.12,
+      "page": 218,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 200.48,
+      "page": 219,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 201.16,
+      "page": 220,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 201.64,
+      "page": 221,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 202.175,
+      "page": 222,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 202.71,
+      "page": 223,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 203.245,
+      "page": 224,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 203.78,
+      "page": 225,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 204.42,
+      "page": 226,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 204.86,
+      "page": 227,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 205.38,
+      "page": 228,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 205.9,
+      "page": 229,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 206.42,
+      "page": 230,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 207.76,
+      "page": 231,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 208.16,
+      "page": 232,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 208.56,
+      "page": 233,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 208.96,
+      "page": 234,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 209.36,
+      "page": 235,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 210.88,
+      "page": 236,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 211.92,
+      "page": 237,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 212.33,
+      "page": 238,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 212.74,
+      "page": 239,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 213.15,
+      "page": 240,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 213.56,
+      "page": 241,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 214.14,
+      "page": 242,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 214.6,
+      "page": 243,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 215.195,
+      "page": 244,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 215.79,
+      "page": 245,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 216.385,
+      "page": 246,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 216.98,
+      "page": 247,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 217.42,
+      "page": 248,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 217.86,
+      "page": 249,
+      "style": "melodic",
+      "kind": "word"
+    },
+    {
+      "time": 218.615,
+      "page": 250,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 219.37,
+      "page": 251,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 220.125,
+      "page": 252,
+      "style": "melodic",
+      "kind": "sustain"
+    },
+    {
+      "time": 221.03,
+      "page": -1,
+      "kind": "silence",
+      "style": "melodic"
+    }
+  ]
+}

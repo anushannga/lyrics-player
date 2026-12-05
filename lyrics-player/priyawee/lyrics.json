@@ -1,0 +1,254 @@
+[
+  {
+    "id": 0,
+    "language": "si",
+    "text": "පාට කූරක පාට බොඳ වෙලා",
+    "alignment_text": "paata kooraka paata bonda welaa"
+  },
+  {
+    "id": 1,
+    "language": "si",
+    "text": "පිටු පුරා ලස්සන රුවක් මැවීලා",
+    "alignment_text": "pitu puraa lassana ruwak maewilaa"
+  },
+  {
+    "id": 2,
+    "language": "si",
+    "text": "හැඟුම් පිරෙනා මුළු රැයක් පුරා",
+    "alignment_text": "haengum pirenaa mulu raeyak puraa"
+  },
+  {
+    "id": 3,
+    "language": "si",
+    "text": "ළංව දිදුළන දෑස් යුග බැඳීලා",
+    "alignment_text": "langwa didulana daes yuga baendilaa"
+  },
+  {
+    "id": 4,
+    "language": "si",
+    "text": "ඔබ ලඟින් ඉන්නා විටදී මා",
+    "alignment_text": "oba langin innaa witadee maa"
+  },
+  {
+    "id": 5,
+    "language": "si",
+    "text": "ඔබ දුන්නු උණුහුම් සිහිනයක් වීලා",
+    "alignment_text": "oba dunnu unuhum sihinayak wilaa"
+  },
+  {
+    "id": 6,
+    "language": "si",
+    "text": "ඔබ තෙමූ දෙකොපුල් වියැළීලා",
+    "alignment_text": "oba themoo dekopul wiyaelilaa"
+  },
+  {
+    "id": 7,
+    "language": "si",
+    "text": "ඔබ නැගූ හසරැල් මතකයක් වීලා",
+    "alignment_text": "oba naegoo hasarael mathakayak wilaa"
+  },
+  {
+    "id": 8,
+    "language": "si",
+    "text": "ප්‍රියාවී",
+    "alignment_text": "priyawee"
+  },
+  {
+    "id": 9,
+    "language": "si",
+    "text": "ඔබ සිහිනයෙන් ළංවී",
+    "alignment_text": "oba sihinayen langweee"
+  },
+  {
+    "id": 10,
+    "language": "si",
+    "text": "සිප ගන්න සැරසෙද්දී",
+    "alignment_text": "sipa ganna saeraseiddee"
+  },
+  {
+    "id": 11,
+    "language": "si",
+    "text": "ඔබ යළිත් සැඟවෙවී",
+    "alignment_text": "oba yalith saengawewee"
+  },
+  {
+    "id": 12,
+    "language": "si",
+    "text": "ප්‍රියාවී",
+    "alignment_text": "priyawee"
+  },
+  {
+    "id": 13,
+    "language": "si",
+    "text": "ඔබ සිහිනයෙන් ළංවී",
+    "alignment_text": "oba sihinayen langweee"
+  },
+  {
+    "id": 14,
+    "language": "si",
+    "text": "අත ගන්න සැරසෙද්දී",
+    "alignment_text": "atha ganna saeraseiddee"
+  },
+  {
+    "id": 15,
+    "language": "si",
+    "text": "ඔබ යළිත් සැඟවේවී",
+    "alignment_text": "oba yalith saengawewee"
+  },
+  {
+    "id": 16,
+    "language": "si",
+    "text": "සැබෑ නොමවෙන සිහිනයක් නිසා",
+    "alignment_text": "saebae nomawena sihinayak nisaa"
+  },
+  {
+    "id": 17,
+    "language": "si",
+    "text": "සිතක් නළවන සැනසුමක් නොදීලා",
+    "alignment_text": "sithak nalawana saenasumak nodeelaa"
+  },
+  {
+    "id": 18,
+    "language": "si",
+    "text": "පැතුම් බිඳලන මතකයක් නිසා",
+    "alignment_text": "paethum bindalana mathakayak nisaa"
+  },
+  {
+    "id": 19,
+    "language": "si",
+    "text": "සිහින අතරෙම ඔබේ රුව මැකීලා",
+    "alignment_text": "sihina atharema obe ruwa maekilaa"
+  },
+  {
+    "id": 20,
+    "language": "si",
+    "text": "ඔබ ළඟින් ඉඳිනා විටදී මා",
+    "alignment_text": "oba langin indinaa witadee maa"
+  },
+  {
+    "id": 21,
+    "language": "si",
+    "text": "ඔබ දුන්නු උණුහුම් සිහිනයක් වීලා",
+    "alignment_text": "oba dunnu unuhum sihinayak wilaa"
+  },
+  {
+    "id": 22,
+    "language": "si",
+    "text": "ඔබ තෙමූ දෙකොපුල් වියැළීලා",
+    "alignment_text": "oba themoo dekopul wiyaelilaa"
+  },
+  {
+    "id": 23,
+    "language": "si",
+    "text": "ඔබ නැගූ හසරැල් මතකයක් වීලා",
+    "alignment_text": "oba naegoo hasarael mathakayak wilaa"
+  },
+  {
+    "id": 24,
+    "language": "si",
+    "text": "ප්‍රියාවී",
+    "alignment_text": "priyawee"
+  },
+  {
+    "id": 25,
+    "language": "si",
+    "text": "ඔබ සිහිනයෙන් ළංවී",
+    "alignment_text": "oba sihinayen langweee"
+  },
+  {
+    "id": 26,
+    "language": "si",
+    "text": "සිප ගන්න සැරසෙද්දී",
+    "alignment_text": "sipa ganna saeraseiddee"
+  },
+  {
+    "id": 27,
+    "language": "si",
+    "text": "ඔබ යළිත් සැඟවෙවී",
+    "alignment_text": "oba yalith saengawewee"
+  },
+  {
+    "id": 28,
+    "language": "si",
+    "text": "ප්‍රියාවී",
+    "alignment_text": "priyawee"
+  },
+  {
+    "id": 29,
+    "language": "si",
+    "text": "ඔබ සිහිනයෙන් ළංවී",
+    "alignment_text": "oba sihinayen langweee"
+  },
+  {
+    "id": 30,
+    "language": "si",
+    "text": "අත ගන්න සැරසෙද්දී",
+    "alignment_text": "atha ganna saeraseiddee"
+  },
+  {
+    "id": 31,
+    "language": "si",
+    "text": "ඔබ යළිත් සැඟවේවී",
+    "alignment_text": "oba yalith saengawewee"
+  },
+  {
+    "id": 32,
+    "language": "si",
+    "text": "පාට කූරක පාට බොඳ වෙලා",
+    "alignment_text": "paata kooraka paata bonda welaa"
+  },
+  {
+    "id": 33,
+    "language": "si",
+    "text": "පිටු පුරා ලස්සන රුවක් මැවිලා",
+    "alignment_text": "pitu puraa lassana ruwak maewilaa"
+  },
+  {
+    "id": 34,
+    "language": "si",
+    "text": "ප්‍රියාවී",
+    "alignment_text": "priyawee"
+  },
+  {
+    "id": 35,
+    "language": "si",
+    "text": "ඔබ සිහිනයෙන් ළංවී",
+    "alignment_text": "oba sihinayen langweee"
+  },
+  {
+    "id": 36,
+    "language": "si",
+    "text": "සිප ගන්න සැරසෙද්දී",
+    "alignment_text": "sipa ganna saeraseiddee"
+  },
+  {
+    "id": 37,
+    "language": "si",
+    "text": "ඔබ යළිත් සැඟවෙවී",
+    "alignment_text": "oba yalith saengawewee"
+  },
+  {
+    "id": 38,
+    "language": "si",
+    "text": "ප්‍රියාවී",
+    "alignment_text": "priyawee"
+  },
+  {
+    "id": 39,
+    "language": "si",
+    "text": "ඔබ සිහිනයෙන් ළංවී",
+    "alignment_text": "oba sihinayen langweee"
+  },
+  {
+    "id": 40,
+    "language": "si",
+    "text": "අත ගන්න සැරසෙද්දී",
+    "alignment_text": "atha ganna saeraseiddee"
+  },
+  {
+    "id": 41,
+    "language": "si",
+    "text": "ඔබ යළිත් සැඟවේවී",
+    "alignment_text": "oba yalith saengawewee"
+  }
+]

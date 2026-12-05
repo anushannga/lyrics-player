@@ -40,6 +40,8 @@ This repository contains the Arduino lyric player projects listed below.
 | Pawi Yai | [pawi-yai](lyrics-player/pawi-yai/) | Whole-word Sinhala and English lyrics with progressive dots |
 | Mulawe | [mulawe](lyrics-player/mulawe/) | Whole-word Sinhala lyrics with progressive dots |
 | Thamarasa | [thamarasa](lyrics-player/thamarasa/) | Whole-word Sinhala lyrics with progressive dots |
+| Priyawee | [priyawee](lyrics-player/priyawee/) | Whole-word Sinhala lyrics with progressive dots |
+| Wahi Bindu Watenawanam | [wahi-bindu-watenawanam](lyrics-player/wahi-bindu-watenawanam/) | Whole-word Sinhala lyrics with progressive dots |
 
 ## Requirements
 
