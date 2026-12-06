@@ -1,0 +1,61 @@
+{
+  "selection": "Long aligned word endings held until the next lyric; not listening-confirmed",
+  "words": [
+    {
+      "line": 11,
+      "word": 4,
+      "text": "තියලා",
+      "duration": 1.5,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 13,
+      "word": 4,
+      "text": "තියලා",
+      "duration": 1.38,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 14,
+      "word": 3,
+      "text": "ඉඳලා",
+      "duration": 1.36,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 22,
+      "word": 1,
+      "text": "ලංවෙන්නම්",
+      "duration": 1.04,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 31,
+      "word": 4,
+      "text": "තියලා",
+      "duration": 1.36,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 32,
+      "word": 3,
+      "text": "ඉඳලා",
+      "duration": 0.94,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 33,
+      "word": 4,
+      "text": "තියලා",
+      "duration": 1.42,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 34,
+      "word": 3,
+      "text": "ඉඳලා",
+      "duration": 1.52,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    }
+  ]
+}

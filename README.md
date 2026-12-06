@@ -42,6 +42,9 @@ This repository contains the Arduino lyric player projects listed below.
 | Thamarasa | [thamarasa](lyrics-player/thamarasa/) | Whole-word Sinhala lyrics with progressive dots |
 | Priyawee | [priyawee](lyrics-player/priyawee/) | Whole-word Sinhala lyrics with progressive dots |
 | Wahi Bindu Watenawanam | [wahi-bindu-watenawanam](lyrics-player/wahi-bindu-watenawanam/) | Whole-word Sinhala lyrics with progressive dots |
+| Numba Ha | [numba-ha](lyrics-player/numba-ha/) | Whole-word Sinhala lyrics with progressive dots |
+| Manabandu Karanawak | [manabandu-karanawak](lyrics-player/manabandu-karanawak/) | Whole-word Sinhala and English lyrics with progressive dots |
+| Sanda Nuba Awidin | [sanda-nuba-awidin](lyrics-player/sanda-nuba-awidin/) | Whole-word Sinhala lyrics with progressive dots |
 
 ## Requirements
 

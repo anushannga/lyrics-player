@@ -1,0 +1,158 @@
+[
+  {
+    "id": 0,
+    "language": "si",
+    "text": "මගෙ හිත හරි කලබල නුඹ දෙස බල බල",
+    "alignment_text": "mage hitha hari kalabala numba desa bala bala"
+  },
+  {
+    "id": 1,
+    "language": "si",
+    "text": "නිතරම හිතවතියේ",
+    "alignment_text": "nitharama hithawathiye"
+  },
+  {
+    "id": 2,
+    "language": "si",
+    "text": "නුඹ මගෙ ලඟ උන් හැටි",
+    "alignment_text": "numba mage langa un haeti"
+  },
+  {
+    "id": 3,
+    "language": "si",
+    "text": "සෙනෙහස දුන් හැටි අද වගෙ මතක තියේ",
+    "alignment_text": "senehasa dun haeti ada wage mathaka thiye"
+  },
+  {
+    "id": 4,
+    "language": "si",
+    "text": "නුඹ හා හමුවී මොහොතක් තිබුනී නොදැනීම ගෙවෙනා",
+    "alignment_text": "numba haa hamuwee mohothak thibunee nodaeneema gewenaa"
+  },
+  {
+    "id": 5,
+    "language": "si",
+    "text": "අද මා මෙහි වී මොහොතාක් රැඳුනී සිතුවිලි මැවෙනා",
+    "alignment_text": "ada maa mehi wee mohothaak raendunee sithuwili maewenaa"
+  },
+  {
+    "id": 6,
+    "language": "si",
+    "text": "ඔය නෙතු හමුවන තුරු පාර දිහා",
+    "alignment_text": "oya nethu hamuwana thuru paara dihaa"
+  },
+  {
+    "id": 7,
+    "language": "si",
+    "text": "බලමින් තව වෙහෙසයි දෑසට මා",
+    "alignment_text": "balamin thawa wehesai daesata maa"
+  },
+  {
+    "id": 8,
+    "language": "si",
+    "text": "කිමදෝ පමා වූ ඒ කාරණා",
+    "alignment_text": "kimado pamaa woo e kaaranaa"
+  },
+  {
+    "id": 9,
+    "language": "si",
+    "text": "මගෙ සතුටකදී නුඹ පාන සිනා",
+    "alignment_text": "mage sathutakadee numba paana sinaa"
+  },
+  {
+    "id": 10,
+    "language": "si",
+    "text": "ඔබ ලඟ රැඳුනේ ඔය ස්නේහෙට මා",
+    "alignment_text": "oba langa raendune oya sneheta maa"
+  },
+  {
+    "id": 11,
+    "language": "si",
+    "text": "සිතුවිලි මැද කිමිද මා භාවනා",
+    "alignment_text": "sithuwili maeda kimida maa bhaawanaa"
+  },
+  {
+    "id": 12,
+    "language": "si",
+    "text": "සුරඟනක් විලස ඈ සැරසිලා එනතුරා හිඳිමි මේ යාමේ",
+    "alignment_text": "suranganak wilasa ae saerasillaa enathuraa hindimi me yaame"
+  },
+  {
+    "id": 13,
+    "language": "si",
+    "text": "සොඳුරියේ නුඹ කොහේ කොතැනදෝ දකින තුරු ඉවසුම් නෑ",
+    "alignment_text": "sonduriye numba kohe kothaenado dakina thuru iwasum nae"
+  },
+  {
+    "id": 14,
+    "language": "si",
+    "text": "නුඹ ලඟ මගෙ පාලු මෑකේවී",
+    "alignment_text": "numba langa mage paalu maekewee"
+  },
+  {
+    "id": 15,
+    "language": "si",
+    "text": "මගෙ අඳුරට නුඹ සඳ වේවී",
+    "alignment_text": "mage andurata numba sanda wewee"
+  },
+  {
+    "id": 16,
+    "language": "si",
+    "text": "නුඹ වෙත මගෙ රහස ඇසේවී",
+    "alignment_text": "numba wetha mage rahasa aesewee"
+  },
+  {
+    "id": 17,
+    "language": "si",
+    "text": "සඳ අද මගෙ අහසෙ දිලේවී",
+    "alignment_text": "sanda ada mage ahase dilewee"
+  },
+  {
+    "id": 18,
+    "language": "si",
+    "text": "නුඹ හා හමුවී මොහොතක් තිබුනී නොදැනීම ගෙවෙනා",
+    "alignment_text": "numba haa hamuwee mohothak thibunee nodaeneema gewenaa"
+  },
+  {
+    "id": 19,
+    "language": "si",
+    "text": "අද මා මෙහි වී මොහොතාක් රැඳුනී සිතුවිලි මැවෙනා",
+    "alignment_text": "ada maa mehi wee mohothaak raendunee sithuwili maewenaa"
+  },
+  {
+    "id": 20,
+    "language": "si",
+    "text": "ඔය නෙතු හමුවන තුරු පාර දිහා",
+    "alignment_text": "oya nethu hamuwana thuru paara dihaa"
+  },
+  {
+    "id": 21,
+    "language": "si",
+    "text": "බලමින් තව වෙහෙසයි දෑසට මා",
+    "alignment_text": "balamin thawa wehesai daesata maa"
+  },
+  {
+    "id": 22,
+    "language": "si",
+    "text": "කිමදෝ පමා වූ ඒ කාරණා",
+    "alignment_text": "kimado pamaa woo e kaaranaa"
+  },
+  {
+    "id": 23,
+    "language": "si",
+    "text": "මගෙ සතුටකදී නුඹ පාන සිනා",
+    "alignment_text": "mage sathutakadee numba paana sinaa"
+  },
+  {
+    "id": 24,
+    "language": "si",
+    "text": "ඔබ ලඟ රැඳුනේ ඔය ස්නේහෙට මා",
+    "alignment_text": "oba langa raendune oya sneheta maa"
+  },
+  {
+    "id": 25,
+    "language": "si",
+    "text": "සිතුවිලි මැද කිමිද මා භාවනා",
+    "alignment_text": "sithuwili maeda kimida maa bhaawanaa"
+  }
+]

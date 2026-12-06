@@ -1,0 +1,173 @@
+{
+  "selection": "Long aligned word endings held until the next lyric; not listening-confirmed",
+  "words": [
+    {
+      "line": 0,
+      "word": 2,
+      "text": "සරසා",
+      "duration": 0.98,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 1,
+      "word": 2,
+      "text": "ගිලුනා",
+      "duration": 0.92,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 2,
+      "word": 4,
+      "text": "වෙලා",
+      "duration": 1.54,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 4,
+      "word": 2,
+      "text": "හංගා",
+      "duration": 1.18,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 5,
+      "word": 2,
+      "text": "ගෙවෙනවා",
+      "duration": 2.7,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 6,
+      "word": 2,
+      "text": "ඇවිලිලා",
+      "duration": 2.68,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 7,
+      "word": 3,
+      "text": "සිනා",
+      "duration": 2.08,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 8,
+      "word": 2,
+      "text": "පුරා",
+      "duration": 0.94,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 11,
+      "word": 4,
+      "text": "මගේ",
+      "duration": 0.98,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 13,
+      "word": 4,
+      "text": "මගේ",
+      "duration": 0.92,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 14,
+      "word": 5,
+      "text": "කියන්",
+      "duration": 1.1,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 15,
+      "word": 3,
+      "text": "ඉන්නම්",
+      "duration": 1.12,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 16,
+      "word": 5,
+      "text": "බලන්",
+      "duration": 1.1,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 17,
+      "word": 3,
+      "text": "ඉන්නම්",
+      "duration": 1.14,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 18,
+      "word": 4,
+      "text": "හිතුමතින්",
+      "duration": 1.66,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 20,
+      "word": 4,
+      "text": "උනුහුමෙන්",
+      "duration": 1.54,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 21,
+      "word": 2,
+      "text": "හිතින්",
+      "duration": 1.12,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 24,
+      "word": 2,
+      "text": "ඇවිලිලා",
+      "duration": 2.64,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 25,
+      "word": 3,
+      "text": "සිනා",
+      "duration": 2.06,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 29,
+      "word": 4,
+      "text": "මගේ",
+      "duration": 0.94,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 30,
+      "word": 5,
+      "text": "කියන්",
+      "duration": 1.2,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 31,
+      "word": 3,
+      "text": "ඉන්නම්",
+      "duration": 1.32,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 32,
+      "word": 5,
+      "text": "බලන්",
+      "duration": 1.16,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 33,
+      "word": 3,
+      "text": "ඉන්නම්",
+      "duration": 1.24,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    }
+  ]
+}
