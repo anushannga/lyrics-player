@@ -1,0 +1,96 @@
+{
+  "selection": "Long aligned word endings held until the next lyric; not listening-confirmed",
+  "words": [
+    {
+      "line": 3,
+      "word": 1,
+      "text": "පමණක්",
+      "duration": 1.38,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 4,
+      "word": 1,
+      "text": "නිවෙනා",
+      "duration": 3.45,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 8,
+      "word": 3,
+      "text": "සනසා",
+      "duration": 1.66,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 15,
+      "word": 4,
+      "text": "ගාව",
+      "duration": 0.97,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 18,
+      "word": 5,
+      "text": "ආයේ",
+      "duration": 1.9,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 19,
+      "word": 6,
+      "text": "ආයේ",
+      "duration": 1.3,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 21,
+      "word": 2,
+      "text": "සසරේම",
+      "duration": 5.52,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 22,
+      "word": 3,
+      "text": "ළගින්",
+      "duration": 1.06,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 23,
+      "word": 2,
+      "text": "හැමදාම",
+      "duration": 1.98,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 24,
+      "word": 2,
+      "text": "නොවනා",
+      "duration": 1.18,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 26,
+      "word": 3,
+      "text": "නිවෙනා",
+      "duration": 2.16,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 31,
+      "word": 3,
+      "text": "කෙනාව",
+      "duration": 1.66,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 35,
+      "word": 2,
+      "text": "ගාව",
+      "duration": 0.98,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    }
+  ]
+}

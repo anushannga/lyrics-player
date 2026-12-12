@@ -1,0 +1,124 @@
+{
+  "selection": "Long aligned word endings held until the next lyric; not listening-confirmed",
+  "words": [
+    {
+      "line": 0,
+      "word": 5,
+      "text": "සැනසෙන්න",
+      "duration": 1.78,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 1,
+      "word": 6,
+      "text": "වෙන්න",
+      "duration": 1.08,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 2,
+      "word": 6,
+      "text": "සීතල",
+      "duration": 0.96,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 3,
+      "word": 5,
+      "text": "උණුහුම",
+      "duration": 1.54,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 5,
+      "word": 9,
+      "text": "දැනේ",
+      "duration": 0.92,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 7,
+      "word": 9,
+      "text": "නොවේ",
+      "duration": 1.04,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 8,
+      "word": 8,
+      "text": "බැරිය",
+      "duration": 0.9,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 10,
+      "word": 7,
+      "text": "තැන",
+      "duration": 0.9,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 11,
+      "word": 9,
+      "text": "දැනගෙන",
+      "duration": 1.02,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 13,
+      "word": 9,
+      "text": "දැනේ",
+      "duration": 0.9,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 14,
+      "word": 9,
+      "text": "තියේ",
+      "duration": 0.9,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 15,
+      "word": 9,
+      "text": "නොවේ",
+      "duration": 0.9,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 16,
+      "word": 9,
+      "text": "රාත්‍රියේ",
+      "duration": 1.42,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 17,
+      "word": 9,
+      "text": "පාළුවේ",
+      "duration": 1.34,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 18,
+      "word": 8,
+      "text": "ප්‍රේමියේ",
+      "duration": 1.26,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 19,
+      "word": 9,
+      "text": "පාඩුවේ",
+      "duration": 1.84,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    },
+    {
+      "line": 23,
+      "word": 9,
+      "text": "නොවේ",
+      "duration": 0.94,
+      "basis": "aligned phrase ending of at least 0.9 seconds"
+    }
+  ]
+}

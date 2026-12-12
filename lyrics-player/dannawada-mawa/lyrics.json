@@ -1,0 +1,218 @@
+[
+  {
+    "id": 0,
+    "language": "si",
+    "text": "කාලෙකට කලියෙන්",
+    "alignment_text": "kaalekata kaliyen"
+  },
+  {
+    "id": 1,
+    "language": "si",
+    "text": "නුබෙන් නිවෙනා කෙනෙක් උන්නා",
+    "alignment_text": "nuben niwenaa kenek unnaa"
+  },
+  {
+    "id": 2,
+    "language": "si",
+    "text": "මමත් හොදින් දන්නා",
+    "alignment_text": "mamath hodhin dhannaa"
+  },
+  {
+    "id": 3,
+    "language": "si",
+    "text": "ඇගෙන් පමණක්",
+    "alignment_text": "aegen pamanak"
+  },
+  {
+    "id": 4,
+    "language": "si",
+    "text": "හිතින් නිවෙනා",
+    "alignment_text": "hithin niwenaa"
+  },
+  {
+    "id": 5,
+    "language": "si",
+    "text": "දින නෑ යලිත් එන්නේ",
+    "alignment_text": "dhina nae yalith enne"
+  },
+  {
+    "id": 6,
+    "language": "si",
+    "text": "මතක ගානේ නුබව විමසා",
+    "alignment_text": "mathaka gaane nubawa wimasaa"
+  },
+  {
+    "id": 7,
+    "language": "si",
+    "text": "නුඹ නෑ ළගින් රැදුනේ",
+    "alignment_text": "numba nae langin raedhune"
+  },
+  {
+    "id": 8,
+    "language": "si",
+    "text": "එදා වාගේ මාව සනසා",
+    "alignment_text": "edhaa waage maawa sanasaa"
+  },
+  {
+    "id": 9,
+    "language": "si",
+    "text": "පෙරදාක උන්නු ආදරී නුඹ",
+    "alignment_text": "peradhaaka unnu aadharee numba"
+  },
+  {
+    "id": 10,
+    "language": "si",
+    "text": "දන්නවාද මාව",
+    "alignment_text": "dhannawaadha maawa"
+  },
+  {
+    "id": 11,
+    "language": "si",
+    "text": "දන්නවාද මාව",
+    "alignment_text": "dhannawaadha maawa"
+  },
+  {
+    "id": 12,
+    "language": "si",
+    "text": "නුඹ ගාව උන් කෙනාව",
+    "alignment_text": "numba gaawa un kenaawa"
+  },
+  {
+    "id": 13,
+    "language": "si",
+    "text": "මගෙ මතකය නුඹ ගාව",
+    "alignment_text": "mage mathakaya numba gaawa"
+  },
+  {
+    "id": 14,
+    "language": "si",
+    "text": "නුඹ ඇයි වෙනකෙකු ගාව",
+    "alignment_text": "numba aei wenakeku gaawa"
+  },
+  {
+    "id": 15,
+    "language": "si",
+    "text": "නුඹ නෑ අද මං ගාව",
+    "alignment_text": "numba nae adha mang gaawa"
+  },
+  {
+    "id": 16,
+    "language": "si",
+    "text": "තරු ගානේ මැව් හීන",
+    "alignment_text": "tharu gaane maew heena"
+  },
+  {
+    "id": 17,
+    "language": "si",
+    "text": "බිදුනාද මං ගාව",
+    "alignment_text": "bidhunaadha mang gaawa"
+  },
+  {
+    "id": 18,
+    "language": "si",
+    "text": "මතක ළග නවතින්නේ නෑ මං ආයේ",
+    "alignment_text": "mathaka langa nawathinne nae mang aaye"
+  },
+  {
+    "id": 19,
+    "language": "si",
+    "text": "නුඹව මට මගෙ වෙන්නෙ නෑ නම් ආයේ",
+    "alignment_text": "numbawa mata mage wenne nae nam aaye"
+  },
+  {
+    "id": 20,
+    "language": "si",
+    "text": "මම උන්නා නුඹේ ළගින්",
+    "alignment_text": "mama unnaa numbe langin"
+  },
+  {
+    "id": 21,
+    "language": "si",
+    "text": "නුඹේම වී සසරේම",
+    "alignment_text": "numbema wee sasarema"
+  },
+  {
+    "id": 22,
+    "language": "si",
+    "text": "නුඹ උන්නේ මගේ ළගින්",
+    "alignment_text": "numba unne mage langin"
+  },
+  {
+    "id": 23,
+    "language": "si",
+    "text": "මගේ නොවී හැමදාම",
+    "alignment_text": "mage nowee haemadhaama"
+  },
+  {
+    "id": 24,
+    "language": "si",
+    "text": "කවදාවත් මගේ නොවනා",
+    "alignment_text": "kawadhaawath mage nowanaa"
+  },
+  {
+    "id": 25,
+    "language": "si",
+    "text": "නුඹ ළඟ මං ආලේ සොයනා",
+    "alignment_text": "numba langa mang aale soyanaa"
+  },
+  {
+    "id": 26,
+    "language": "si",
+    "text": "මං නුඹගෙන් තව නිවෙනා",
+    "alignment_text": "mang numbagen thawa niwenaa"
+  },
+  {
+    "id": 27,
+    "language": "si",
+    "text": "දිනයක් නෑ යළි පතනා",
+    "alignment_text": "dhinayak nae yali pathanaa"
+  },
+  {
+    "id": 28,
+    "language": "si",
+    "text": "පෙරදාක උන්නු ආදරී නුඹ",
+    "alignment_text": "peradhaaka unnu aadharee numba"
+  },
+  {
+    "id": 29,
+    "language": "si",
+    "text": "දන්නවාද මාව",
+    "alignment_text": "dhannawaadha maawa"
+  },
+  {
+    "id": 30,
+    "language": "si",
+    "text": "දන්නවාද මාව",
+    "alignment_text": "dhannawaadha maawa"
+  },
+  {
+    "id": 31,
+    "language": "si",
+    "text": "නුඹ ගාව උන් කෙනාව",
+    "alignment_text": "numba gaawa un kenaawa"
+  },
+  {
+    "id": 32,
+    "language": "si",
+    "text": "මගෙ මතකය නුඹ ගාව",
+    "alignment_text": "mage mathakaya numba gaawa"
+  },
+  {
+    "id": 33,
+    "language": "si",
+    "text": "නුඹ ඇයි වෙනකෙකු ගාව",
+    "alignment_text": "numba aei wenakeku gaawa"
+  },
+  {
+    "id": 34,
+    "language": "si",
+    "text": "තරු ගානේ මැව් හීන",
+    "alignment_text": "tharu gaane maew heena"
+  },
+  {
+    "id": 35,
+    "language": "si",
+    "text": "බිදුනාද මං ගාව",
+    "alignment_text": "bidhunaadha mang gaawa"
+  }
+]

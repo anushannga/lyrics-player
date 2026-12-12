@@ -45,6 +45,8 @@ This repository contains the Arduino lyric player projects listed below.
 | Numba Ha | [numba-ha](lyrics-player/numba-ha/) | Whole-word Sinhala lyrics with progressive dots |
 | Manabandu Karanawak | [manabandu-karanawak](lyrics-player/manabandu-karanawak/) | Whole-word Sinhala and English lyrics with progressive dots |
 | Sanda Nuba Awidin | [sanda-nuba-awidin](lyrics-player/sanda-nuba-awidin/) | Whole-word Sinhala lyrics with progressive dots |
+| Dannawada Mawa | [dannawada-mawa](lyrics-player/dannawada-mawa/) | Whole-word Sinhala lyrics with progressive dots |
+| Ma Deparak | [ma-deparak](lyrics-player/ma-deparak/) | Whole-word Sinhala lyrics with progressive dots |
 
 ## Requirements
 
